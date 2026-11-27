@@ -9,6 +9,9 @@ h4 a {
 
 # Oral presentations
 
+#### Oberseminar Dynamics, Munich (11/2026)
+System identification from stationary distributions through structure and noise ([slides](../content/presentations/PresentationOberseminarDynamics.pdf){target="_blank"})
+
 #### IMS Annual Meeting 2026, Salzburg (07/2026)
 Non-parametric recovery of causal diffusion mechanisms from equilibrium observations
 
